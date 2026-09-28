@@ -245,7 +245,7 @@ Q-classes는 `build/generated/querydsl/`에 자동 생성됩니다.
 
 ### 인증 아키텍처
 
-- **세션 기반 인증** (JWT 아님)
+- **세션 기반 인증**
 - **Form Login 비활성화**, 커스텀 로그인: `/controller/register/login`
 - **OAuth2 지원**: 카카오, 네이버
 - **RegisterSecurityFilter**: Origin/Referer 검증, Rate Limiting
